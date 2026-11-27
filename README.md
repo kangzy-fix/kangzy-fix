@@ -32,7 +32,7 @@
 
 👯 I’m good at **Fullstack web development, Mobile Development & Ethical Hacking.**
 
- 💬 Ask me about **Vanilla Javascript,React,Angular, Flutter,Python, Ruby on Rails,SQL,HTML,CSS**
+ 💬 Ask me about **Vanilla JavaScript, React, Angular, Flutter, Python, Ruby on Rails, SQL, HTML, CSS**
 
 📫 How to reach me **kangzyfix@gmail.com or iankangacha@gmail.com**
 
@@ -41,7 +41,7 @@
 ⚡️ Fun fact <br>
           `There are around 700 separate programming languages.`
           <br>
-           `Coding will soon be as important as reading`
+           `Coding will soon be as important as reading.`
            <br> 
            `The first programmer was the daughter of a mad poet.`
            <br>
